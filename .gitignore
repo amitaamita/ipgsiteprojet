@@ -1,0 +1,16 @@
+# Ignore uploads, cache, backups
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/backups/
+
+# Ignore config and system files
+wp-config.php
+*.sql
+*.zip
+*.rar
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
